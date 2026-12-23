@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Ayham Alderbashi, AI for network security. Packets travel through an Ethernet cable, and a suspicious one is blocked." width="100%">
+  <img src="./assets/header.svg" alt="Ayham Alderbashi, AI for network security. An AI checkpoint scans packets on an Ethernet cable, lets safe ones through, and blocks a suspicious one." width="100%">
 </p>
 
-I'm **Ayham**, a cybersecurity student at Zarqa University in Jordan. My goal is to use **artificial intelligence to protect networks**: spotting suspicious traffic and responding to it.
+I'm **Ayham**, a cybersecurity student at Zarqa University in Jordan and the **founder of Breakers**, a volunteer student technology team. My goal is to use **artificial intelligence to protect networks**: spotting suspicious traffic and responding to it.
 
 That starts with understanding networks well, so I'm studying for the CCNA now and moving on to the CCNP after it.
 
@@ -12,11 +12,11 @@ That starts with understanding networks well, so I'm studying for the CCNA now a
 
 <img src="./assets/route.svg" alt="CCNA now, CCNP next, then AI for network security." width="100%">
 
-| Stage | What it covers |
+| Stage | What I focus on |
 | :--- | :--- |
-| CCNA | Networking basics, switching, routing, and security fundamentals |
-| CCNP | Deeper enterprise networking |
-| AI for network security | Python automation, traffic analysis, and threat detection |
+| CCNA | How networks work: switching, routing, and security fundamentals |
+| CCNP | Advanced networking and network security |
+| AI for network security | Python, traffic analysis, and detecting threats |
 
 **Progress:** 3 labs so far. Latest topic: TCP/IP model.
 
@@ -29,17 +29,15 @@ That starts with understanding networks well, so I'm studying for the CCNA now a
 | [CCNA Practical Labs](https://github.com/AyhmQQ/CCNA-Practical-Labs) | Cisco Packet Tracer labs with topologies, lab files, and explanations |
 | [BRK-CYS 2026 CTF Writeups](https://github.com/AyhmQQ/BRK-CYS-2026-CTF-Writeups) | Official writeups for challenges written for the CTF, including cryptography |
 
-## Experience
+## Breakers
 
-- **Breakers, Founder and Team Lead:** I founded a volunteer student technology team and help run its workshops, learning activities, and CTFs, including introductory Linux and Bash sessions.
-- **NASA Space Apps Irbid, Head of Leaders:** I'm part of the local organizing team.
-- **Sense Makeup, ERP system work:** I evaluate user workflows, document issues, and suggest process improvements.
+I founded Breakers and lead the team. I help run its workshops, learning activities, and CTFs, including introductory Linux and Bash sessions.
 
 ## Education
 
 **Cybersecurity, Zarqa University.** Expected graduation in February 2029, with a GPA of 85/100 (Excellent).
 
-Coursework: Computer Networks, Databases, Python, Java, and Web Development.
+Related coursework: Computer Networks, Python, and Databases.
 
 ## Activity
 
