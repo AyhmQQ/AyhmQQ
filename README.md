@@ -1,73 +1,52 @@
 <p align="center">
-  <img src="./assets/network-fieldnotes.svg" alt="Ayham Alderbashi — Networking and Network Security. Cybersecurity student at Zarqa University, preparing for CCNA." width="100%">
+  <img src="./assets/header.svg" alt="Ayham Alderbashi, AI for network security. Packets travel through an Ethernet cable, and a suspicious one is blocked." width="100%">
 </p>
 
-<p align="center">
-  <a href="https://github.com/AyhmQQ/CCNA-Practical-Labs">Explore my CCNA labs</a> &nbsp;·&nbsp;
-  <a href="https://github.com/AyhmQQ/BRK-CYS-2026-CTF-Writeups">Read my CTF writeups</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/ayhmqq/">Connect on LinkedIn</a>
-</p>
+I'm **Ayham**, a cybersecurity student at Zarqa University in Jordan. My goal is to use **artificial intelligence to protect networks**: spotting suspicious traffic and responding to it.
 
-## About this notebook
+That starts with understanding networks well, so I'm studying for the CCNA now and moving on to the CCNP after it.
 
-I'm **Ayham**, a cybersecurity student at **Zarqa University, Jordan**, working toward a career in **networking and network security**. I use this space to document practical work, explain what I learn, and improve one lab at a time.
+**[See my CCNA labs](https://github.com/AyhmQQ/CCNA-Practical-Labs)** or **[connect on LinkedIn](https://www.linkedin.com/in/ayhmqq/)**.
 
-I'm currently **studying for the CCNA**, with my exam planned for the end of 2026. My next goals are deeper networking study through **CCNP** and **network automation with Python**.
+## My route
 
-## 01 / Selected fieldwork
+<img src="./assets/route.svg" alt="CCNA now, CCNP next, then AI for network security." width="100%">
 
-<p>
-<a href="https://github.com/AyhmQQ/CCNA-Practical-Labs"><img src="./assets/project-ccna.svg" width="49%" alt="CCNA Practical Labs — ongoing Packet Tracer topologies, lab files, and notes. Open repository."></a>
-<a href="https://github.com/AyhmQQ/BRK-CYS-2026-CTF-Writeups"><img src="./assets/project-ctf.svg" width="49%" alt="Breakers CTF Archive — cryptography writeups and design notes. Open repository."></a>
-</p>
-
-**Start with the labs:** [Device placement](https://github.com/AyhmQQ/CCNA-Practical-Labs/tree/main/Lab_01_Packet_Tracer_Introduction) · [Cabling](https://github.com/AyhmQQ/CCNA-Practical-Labs/tree/main/Lab_02_Cabling_and_Distances) · [OSI traffic analysis](https://github.com/AyhmQQ/CCNA-Practical-Labs/tree/main/Lab_03_OSI_Model_Traffic_Analysis)
-
-## 02 / My learning route
-
-<img src="./assets/learning-route.svg" width="100%" alt="Current: CCNA foundations and Packet Tracer. Next: network security. Future goals: CCNP and Python network automation.">
-
-<details>
-<summary><strong>Open my learning notebook</strong></summary>
-
-| Area | Where I am |
+| Stage | What it covers |
 | :--- | :--- |
-| Networking | Studying CCNA concepts through Cisco Packet Tracer and IOS CLI practice |
-| Programming | Python, Java, and web development coursework |
-| Data | Database coursework |
-| Cryptography | CTF participation, challenge writing, and documenting ideas |
-| Next steps | Build stronger networking foundations, then deepen network security and automation skills |
+| CCNA | Networking basics, switching, routing, and security fundamentals |
+| CCNP | Deeper enterprise networking |
+| AI for network security | Python automation, traffic analysis, and threat detection |
 
-My approach: understand the concept, build a small lab, inspect the behavior, and write down what I learned.
+**Progress:** 3 labs so far. Latest topic: TCP/IP model.
 
-</details>
+**Tools I use:** Cisco Packet Tracer, Cisco IOS, Python, Linux, and Bash.
 
-## 03 / People & projects
+## Projects
 
-- **Founder & Team Lead · Breakers** — I founded a volunteer student technology team and help coordinate learning activities, workshops, and CTFs, including introductory Linux and Bash sessions.
-- **Head of Leaders · NASA Space Apps Irbid** — Part of the local organizing team.
-- **ERP system work · Sense Makeup** — Evaluating user workflows, documenting issues, and suggesting process improvements.
+| Project | What you'll find |
+| :--- | :--- |
+| [CCNA Practical Labs](https://github.com/AyhmQQ/CCNA-Practical-Labs) | Cisco Packet Tracer labs with topologies, lab files, and explanations |
+| [BRK-CYS 2026 CTF Writeups](https://github.com/AyhmQQ/BRK-CYS-2026-CTF-Writeups) | Official writeups for challenges written for the CTF, including cryptography |
 
-## 04 / Education
+## Experience
 
-**Cybersecurity · Zarqa University**  
-Expected graduation: **February 2029** · GPA: **85/100 (Excellent)**  
+- **Breakers, Founder and Team Lead:** I founded a volunteer student technology team and help run its workshops, learning activities, and CTFs, including introductory Linux and Bash sessions.
+- **NASA Space Apps Irbid, Head of Leaders:** I'm part of the local organizing team.
+- **Sense Makeup, ERP system work:** I evaluate user workflows, document issues, and suggest process improvements.
+
+## Education
+
+**Cybersecurity, Zarqa University.** Expected graduation in February 2029, with a GPA of 85/100 (Excellent).
+
 Coursework: Computer Networks, Databases, Python, Java, and Web Development.
 
-## 05 / Contribution traffic
-
-A moving trail through my GitHub contribution calendar, in the colors of this notebook.
+## Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg">
-  <img src="./assets/contributions-dark.svg" width="100%" alt="Animated snake moving through AyhmQQ's GitHub contribution calendar, with cyan activity squares.">
+  <img src="./assets/contributions-dark.svg" width="100%" alt="Animated snake moving through my GitHub contribution calendar.">
 </picture>
 
-<sub>Refreshed daily from GitHub contribution data · Animation powered by <a href="https://github.com/Platane/snk">snk</a></sub>
-
----
-
-I'm interested in opportunities to learn, collaborate, and gain practical experience in networking and network security. **[Let's connect on LinkedIn.](https://www.linkedin.com/in/ayhmqq/)**
-
-<p align="center"><img src="./assets/footer.svg" width="100%" alt="Build with curiosity. Document with clarity. One lab at a time."></p>
+<sub>Updated daily with <a href="https://github.com/Platane/snk">snk</a>.</sub>
