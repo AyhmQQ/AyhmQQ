@@ -64,6 +64,7 @@ It was my first hackathon. We didn't win, and I came away knowing how the financ
 - [Packet Tracer introduction](https://github.com/AyhmQQ/CCNA-Practical-Labs/tree/main/labs/01-packet-tracer-introduction): a two-branch network, built and cabled.
 - [Cabling and distances](https://github.com/AyhmQQ/CCNA-Practical-Labs/tree/main/labs/02-cabling-and-distances): choosing straight-through, crossover and fiber cables.
 - [OSI model traffic analysis](https://github.com/AyhmQQ/CCNA-Practical-Labs/tree/main/labs/03-osi-model-traffic-analysis): reading STP, OSPF and DHCP traffic layer by layer.
+- [Basic device security](https://github.com/AyhmQQ/CCNA-Practical-Labs/tree/main/labs/04-basic-device-security): setting a router hostname and enable passwords, and how IOS stores them.
 
 <img src="./assets/layers/end.svg" width="100%" alt="A submarine cable runs down to the last line: You reached me. I'm looking for internships in networking and network security.">
 
