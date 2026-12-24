@@ -8,10 +8,11 @@ I'm Ayham, a cybersecurity student in Jordan. This page goes down the seven netw
 
 ```text
 name      Ayham Alderbashi
-studies   Cybersecurity, Zarqa University. GPA 85/100 (Excellent)
+studies   Cybersecurity, Zarqa University
+gpa       85/100 (Excellent)
 now       Preparing for the CCNA, then the CCNP
-goal      AI that detects network threats and responds to them
-tools     Cisco Packet Tracer, Cisco IOS, Python, Linux, Bash
+goal      AI that spots network threats and stops them
+tools     Packet Tracer, Cisco IOS, Python, Linux, Bash
 ```
 
 <img src="./assets/layers/layer-6.svg" width="100%" alt="Layer 6, Presentation. $ decrypt message. Above it, a Wi-Fi link: no cable at all, just radio.">
