@@ -28,6 +28,7 @@ That starts with understanding networks well, so I'm studying for the CCNA now a
 | :--- | :--- |
 | [CCNA Practical Labs](https://github.com/AyhmQQ/CCNA-Practical-Labs) | Cisco Packet Tracer labs with topologies, lab files, and explanations |
 | [BRK-CYS 2026 CTF Writeups](https://github.com/AyhmQQ/BRK-CYS-2026-CTF-Writeups) | Official writeups for challenges written for the CTF, including cryptography |
+| [TVXCTF 2026](https://github.com/AyhmQQ/TVXCTF-2026) | Minecraft-themed CTF challenges to solve: encoding, logic, and cryptography |
 
 ## Breakers
 
